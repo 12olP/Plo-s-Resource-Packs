@@ -2,7 +2,7 @@
 I have made it open sourced.
 
 i made this to opensource my modrinth resource packs :D
-(aka modrinth.com/12olP)
+(aka modrinth.com/user/12olP)
 
 -#- YOU ARE ALLOWED TO CHANGE STUFF IN THIS RESOURCE PACKS. BUT YOU MUST CREDIT ME. -#-
 ----=>> BONUS! SOME RESOURCE PACKS THAT ARE NOT RELEASED YET ARE POSTED HERE!
